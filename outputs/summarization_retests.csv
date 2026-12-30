@@ -1,0 +1,12 @@
+﻿task,temperature,run_number,response_time_seconds,word_count,response
+summarization_retest,0.0,1,172.139,34,"* Renewable energy is now central, driven by falling solar costs and the affordability of onshore wind power.
+* Challenges include the need for grid storage, high costs for long-term energy storage, and financing"
+summarization_retest,0.0,2,96.556,50,"* Renewable energy is now central, driven by falling solar costs and the affordability of onshore wind.
+* Transition obstacles include the need for grid storage, expensive long-term energy storage, and concentrated supply chains.
+* Governments are using tools like carbon pricing, but coordination, infrastructure, and financing remain critical issues."
+summarization_retest,1.0,1,100.345,49,"* Renewable energy has become central due to falling solar costs and cheap onshore wind generation.
+* Obstacles include the need for grid storage, high financing costs for developing countries, and concentrated supply chains.
+* Governments are using tools like auctions and carbon pricing, but success depends on addressing"
+summarization_retest,1.0,2,88.95,50,"* Renewable energy is now central, driven by falling solar costs and the prevalence of cheap onshore wind power.
+* Obstacles include the need for grid storage, expensive long-term storage, and financing challenges for developing countries.
+* Success hinges on addressing issues related to money, infrastructure, and coordination between countries."

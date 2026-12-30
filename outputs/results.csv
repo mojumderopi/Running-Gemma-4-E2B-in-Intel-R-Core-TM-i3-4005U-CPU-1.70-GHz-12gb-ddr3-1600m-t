@@ -1,0 +1,40 @@
+﻿task,temperature,run_number,response_time_seconds,word_count,response
+capabilities,0.0,1,177.307,72,"Capabilities:
+- Generate coherent and contextually relevant text, including articles, stories, and code.
+- Understand and process complex natural language queries.
+- Summarize long texts and extract key information efficiently.
+- Translate between various languages.
+
+Limitations:
+- Knowledge is limited by the training data cutoff date.
+- Cannot access real-time information or events beyond that cutoff.
+- May generate inaccurate or nonsensical information (hallucinations).
+- Lacks personal experiences, consciousness, or physical agency."
+summarization,0.0,1,138.617,34,"* Renewable energy is now central, driven by falling solar costs and the affordability of onshore wind power.
+* Challenges include the need for grid storage, high costs for long-term energy storage, and financing"
+summarization,0.0,2,115.383,50,"* Renewable energy is now central, driven by falling solar costs and the affordability of onshore wind.
+* Transition obstacles include the need for grid storage, expensive long-term energy storage, and concentrated supply chains.
+* Governments are using tools like carbon pricing, but coordination, infrastructure, and financing remain critical issues."
+summarization,0.3,1,100.656,54,"* Renewable energy is now central, driven by falling solar costs and the affordability of onshore wind.
+* Obstacles include the need for energy storage, high financing costs for developing nations, and concentrated supply chains.
+* Governments are using tools like carbon pricing, and success depends on addressing gaps in money, infrastructure, and coordination."
+summarization,0.3,2,105.199,49,"* Renewable energy has become central due to falling solar costs and cheap onshore wind generation.
+* Challenges include the need for grid storage, high costs for long-term energy storage, and financing issues for developing nations.
+* Success depends on addressing gaps in money, infrastructure, and coordination between countries."
+summarization,1.0,1,115.582,18,"* Renewable energy is now central, driven by falling solar costs and the low cost of onshore wind."
+summarization,1.0,2,113.399,5,* Renewable energy is central
+sentiment,0.0,1,22.1,40,"Label: Mixed
+Explanation: The reviewer praises the excellent sound quality and long battery life, but also notes issues with uncomfortable ear cushions and a disconnecting companion app. Additionally, the slow response time from customer support contributes to the negative experience."
+email,0.0,1,105.88,87,"**Subject:** Meeting Request: Project Progress Update
+
+Dear [Supervisor's Name],
+
+I hope this email finds you well.
+
+I am writing to request a 30-minute meeting next week to discuss the progress of the project. I am pleased to inform you that data collection is complete, and the analysis phase is currently underway. I would appreciate the opportunity to review the initial findings with you.
+
+Would either of the following times work for your schedule?
+1. Tuesday at 10:00 AM
+2. Wednesday at 2:00 PM
+
+Please let me know"
